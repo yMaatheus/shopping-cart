@@ -1,6 +1,4 @@
-# Shopping Cart
-
-## 📱 Projeto
+# 📱 Projeto
 
 Veja o projeto em produção clicando [aqui](https://project-shopping-cart-eta.vercel.app/)
 
@@ -15,7 +13,7 @@ Para conseguir seguir este README e rodar o projeto você pode precisar dos segu
 Para ter acesso aos arquivos do projeto você pode clonar usando o seguinte comando:
 
 ```
-git clone git@github.com:yMaatheus/project-shopping-cart.git
+git clone git@github.com:yMaatheus/shopping-cart.git
 ```
 
 ## 🛠️ Abrir e rodar o projeto
